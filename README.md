@@ -2,7 +2,7 @@
 
 Infrastructure engineer specializing in trading systems, blockchain operations, and cloud platforms.
 
-I build and operate the infrastructure that keeps trading systems running and blockchain networks online. Currently consulting for a systematic FX trading firm (10-year engagement) and building [TrakRF](https://github.com/trakrf), an IoT data platform for RFID asset tracking.
+I build and operate the infrastructure that keeps trading systems running and blockchain networks online. Currently consulting for a systematic FX trading firm (10-year engagement) and building [TrakRF](https://github.com/trakrf/platform), an IoT data platform for RFID asset tracking.
 
 ## What I work on
 
